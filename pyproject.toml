@@ -1,0 +1,29 @@
+[project]
+name = "monitor-academico-piaui"
+version = "0.1.0"
+description = "Coletor automatizado de publicações institucionais das instituições de ensino superior do Piauí."
+readme = "README.md"
+authors = [
+    { name = "Rikelry", email = "153693133+Rikelry@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+    "pydantic>=2.0",
+    "ruff>=0.17.7",
+    "selenium>=4.54.0",
+]
+
+[project.scripts]
+monitor-academico-piaui = "monitor_academico_piaui.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "sphinx>=9.2.0",
+]

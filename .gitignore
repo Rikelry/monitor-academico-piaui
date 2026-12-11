@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+wheels/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ambientes e segredos
+.env
+.env.*
+
+# Arquivos do sistema
+.DS_Store
+
+# Documentação gerada pelo Sphinx
+docs/_build/
+
+# Cache do ruff
+.ruff_cache
